@@ -7,6 +7,6 @@ minimumReleaseAge: 1440
 
 blockExoticSubdeps: true
 
-updateConfig:
-    ignoreDependencies:
+update:
+    ignoreDeps:
         - '@types/node'
